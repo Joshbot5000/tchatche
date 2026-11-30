@@ -1,5 +1,5 @@
 {
-"total":488,
+"total":531,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -542,5 +542,52 @@
   ["Mon collègue de bureau","my office mate","courant","Mon collègue de bureau écoute de la musique toute la journée.",""],
   ["Être en déplacement","to be away on business","courant","Je suis en déplacement à Lyon jusqu'à mercredi.",""],
   ["Le télétravail","working from home","courant","Je fais deux jours de télétravail par semaine.",""]
+ ]},
+ {"d":"2026-11-30","t":"Relations","items":[
+  ["Être en couple","to be in a relationship","courant","Ça fait trois ans qu'ils sont en couple.",""],
+  ["Ma moitié","my other half","familier","Je vais demander à ma moitié si on est libres samedi.",""],
+  ["Emménager ensemble","to move in together","courant","On emménage ensemble le mois prochain.",""],
+  ["Demander quelqu'un en mariage","to propose to someone","courant","Il l'a demandée en mariage au sommet de la tour Eiffel.",""],
+  ["Se pacser","to enter a civil partnership","courant","Ils se sont pacsés plutôt que de se marier.","PACS = pacte civil de solidarité, open to all couples."],
+  ["Être fou amoureux","to be madly in love","courant","Il est fou amoureux d'elle depuis le lycée.","« Folle amoureuse » for a woman."],
+  ["Avoir quelqu'un dans la peau","to be crazy about someone","familier","Elle l'a dans la peau, elle ne pense qu'à lui.",""],
+  ["Larguer quelqu'un","to dump someone","familier","Elle l'a largué par texto, la classe !","« Se faire larguer » = to get dumped."],
+  ["On fait une pause","we're on a break","courant","On n'a pas rompu, on fait une pause.",""],
+  ["C'est compliqué","it's complicated","courant","— Vous êtes ensemble ? — C'est compliqué.",""],
+  ["Être collant","to be clingy","familier","Il est un peu trop collant, il m'écrit toutes les heures.","« Collante » for a woman."],
+  ["Faire une scène","to make a scene","courant","Elle lui a fait une scène parce qu'il avait liké la photo de son ex.",""],
+  ["Mettre les choses au clair","to clear the air","courant","Il faut qu'on se parle pour mettre les choses au clair.",""],
+  ["Être infidèle","to be unfaithful","courant","Il n'a jamais été infidèle en dix ans.",""],
+  ["Refaire sa vie","to start a new life with someone","courant","Après son divorce, elle a refait sa vie à Bordeaux.",""],
+  ["Un amour de jeunesse","a childhood sweetheart / first love","courant","Elle a épousé son amour de jeunesse.",""],
+  ["Être fleur bleue","to be a hopeless romantic","familier","Je suis un peu fleur bleue, j'adore les comédies romantiques.",""],
+  ["Filer le parfait amour","to be blissfully happy together","courant","Depuis l'été, ils filent le parfait amour.",""],
+  ["Se séparer à l'amiable","to split up amicably","courant","Ils se sont séparés à l'amiable et sont restés amis.",""],
+  ["Il est toxique","he's toxic","familier","Ton ex est toxique, il cherche toujours à te rabaisser.",""],
+  ["Un couple fusionnel","a couple who are joined at the hip","courant","Ils font tout ensemble, c'est un couple fusionnel.",""]
+ ]},
+ {"d":"2026-11-30","t":"Émotions","items":[
+  ["J'ai le cafard","I'm feeling down","familier","Avec ce temps gris, j'ai le cafard.",""],
+  ["Être aux anges","to be over the moon","courant","Elle a eu son stage, elle est aux anges.",""],
+  ["Être sur un petit nuage","to be on cloud nine","courant","Depuis leur rencontre, il est sur un petit nuage.",""],
+  ["Être à cran","to be on edge","familier","Avant les résultats, tout le monde est à cran.",""],
+  ["Avoir la boule au ventre","to have a knot in one's stomach","courant","J'ai la boule au ventre avant chaque oral.",""],
+  ["Être chamboulé","to be shaken up","familier","Cette nouvelle m'a complètement chamboulé.","Add -e for a woman."],
+  ["Fondre en larmes","to burst into tears","courant","Quand elle a vu son père, elle a fondu en larmes.",""],
+  ["Avoir les larmes aux yeux","to have tears in one's eyes","courant","J'avais les larmes aux yeux à la fin du film.",""],
+  ["Ça me fait chaud au cœur","it warms my heart","courant","Ton message m'a fait chaud au cœur.",""],
+  ["J'ai eu la frousse","I got a fright","familier","Le chien a aboyé d'un coup, j'ai eu la frousse.",""],
+  ["Flipper","to freak out","familier","Je flippe pour mon entretien demain.",""],
+  ["Être dégoûté","to be gutted","familier","J'ai raté le train de deux minutes, je suis dégoûté.","Also means « disgusted » depending on context."],
+  ["Être vexé","to be offended / put out","courant","Elle est vexée qu'on ne l'ait pas invitée.",""],
+  ["Avoir le moral à zéro","to be really low","familier","Depuis sa rupture, il a le moral à zéro.",""],
+  ["Être bien dans sa peau","to feel good about oneself","courant","Depuis qu'elle fait du sport, elle est bien dans sa peau.","Opposite: « mal dans sa peau »."],
+  ["Être ému","to be moved","courant","J'ai été très ému par son discours.","Add -e for a woman."],
+  ["Ça m'a bouleversé","it really shook me / moved me deeply","courant","Ce documentaire m'a bouleversé.",""],
+  ["Être angoissé","to be anxious","courant","Je suis angoissé à l'idée de parler en public.",""],
+  ["Garder son sang-froid","to keep one's cool","courant","Malgré la panique, elle a gardé son sang-froid.",""],
+  ["Avoir le blues","to have the blues","familier","Le dimanche soir, j'ai toujours un peu le blues.",""],
+  ["Éprouver une profonde gratitude","to feel deep gratitude","soutenu","J'éprouve une profonde gratitude envers mes professeurs.",""],
+  ["Être en proie au doute","to be beset by doubt","soutenu","À la veille du concours, il était en proie au doute.",""]
  ]}
 ]}
