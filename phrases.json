@@ -1,5 +1,5 @@
 {
-"total":531,
+"total":573,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -589,5 +589,51 @@
   ["Avoir le blues","to have the blues","familier","Le dimanche soir, j'ai toujours un peu le blues.",""],
   ["Éprouver une profonde gratitude","to feel deep gratitude","soutenu","J'éprouve une profonde gratitude envers mes professeurs.",""],
   ["Être en proie au doute","to be beset by doubt","soutenu","À la veille du concours, il était en proie au doute.",""]
+ ]},
+ {"d":"2026-12-02","t":"Logement","items":[
+  ["Le dépôt de garantie","the deposit","courant","Le proprio ne m'a toujours pas rendu mon dépôt de garantie.","Often called « la caution » in speech."],
+  ["Un garant","a guarantor","courant","Sans garant, c'est presque impossible de louer à Paris.",""],
+  ["Le dossier de location","the rental application","courant","J'ai envoyé mon dossier de location avec trois fiches de paie.",""],
+  ["L'état des lieux","the inventory check (move-in/move-out)","courant","On fait l'état des lieux de sortie samedi matin.","Note every mark, or it can come out of your deposit."],
+  ["Signer le bail","to sign the lease","courant","On signe le bail lundi, puis on récupère les clés.",""],
+  ["Donner son préavis","to give notice","courant","J'ai donné mon préavis, je pars fin janvier.","Usually one month for a furnished flat."],
+  ["Un T2","a one-bedroom flat","courant","On cherche un T2 près de la fac.","T1/F1 = studio; T2 = living room + one bedroom."],
+  ["Un appart meublé","a furnished flat","courant","Pour un an d'Erasmus, un appart meublé, c'est plus simple.",""],
+  ["Les APL","housing benefit","courant","Avec les APL, mon loyer passe à 400 euros.","Aide personnalisée au logement; many students get it."],
+  ["Une chambre de bonne","a tiny attic room","courant","J'ai vécu deux ans dans une chambre de bonne au septième.","Former maids' rooms under Paris roofs."],
+  ["C'est un placard !","it's a shoebox!","familier","Neuf mètres carrés pour 700 euros ? C'est un placard !",""],
+  ["Au sixième sans ascenseur","on the sixth floor with no lift","courant","L'appart est sympa, mais c'est au sixième sans ascenseur.",""],
+  ["Les voisins du dessus","the upstairs neighbours","courant","Les voisins du dessus font la fête tous les week-ends.","« Du dessous » = downstairs."],
+  ["Une passoire thermique","a badly insulated home","courant","Cet appart est une passoire thermique, on gèle en hiver.","G-rated homes can no longer be newly let (since 2025)."],
+  ["Un marchand de sommeil","a slum landlord","courant","Ce marchand de sommeil loue des taudis à prix d'or.",""],
+  ["Sous-louer","to sublet","courant","Je sous-loue ma chambre pendant mon stage à Londres.","Needs the landlord's written consent."],
+  ["Les frais d'agence","agency fees","courant","Entre le loyer et les frais d'agence, ça fait cher l'entrée.",""],
+  ["Il y a de la moisissure","there's mould","courant","Il y a de la moisissure dans la salle de bains, il faut aérer.",""],
+  ["Le syndic","the building management company","courant","Il faut appeler le syndic pour la porte d'entrée cassée.",""],
+  ["La trêve hivernale","the winter ban on evictions","courant","Pendant la trêve hivernale, on ne peut pas expulser un locataire.","Runs from 1 November to 31 March."],
+  ["Être en coloc","to flatshare","familier","Je suis en coloc avec deux étudiants en médecine.",""]
+ ]},
+ {"d":"2026-12-02","t":"Conseils","items":[
+  ["Si j'étais toi,…","if I were you,…","courant","Si j'étais toi, je l'appellerais directement.","Followed by the conditional."],
+  ["Crois-moi","trust me","courant","Crois-moi, tu ne le regretteras pas.",""],
+  ["Fais-toi confiance","trust yourself","courant","Tu as bien révisé, fais-toi confiance.",""],
+  ["Écoute ton instinct","go with your gut","courant","Si tu le sens mal, écoute ton instinct.",""],
+  ["Ne te prends pas la tête","don't stress about it","familier","Ne te prends pas la tête, ce n'est qu'un exposé.",""],
+  ["Lâche rien !","don't give up!","familier","Plus qu'un partiel, lâche rien !",""],
+  ["Ne te mets pas la pression","don't put pressure on yourself","courant","Ne te mets pas la pression, fais de ton mieux.",""],
+  ["Prends du recul","take a step back","courant","Prends du recul avant de répondre à son message.",""],
+  ["Mets-toi à sa place","put yourself in their shoes","courant","Mets-toi à sa place, elle a dû avoir peur.",""],
+  ["Fonce !","go for it!","familier","Tu hésites à postuler ? Fonce !",""],
+  ["Il faut battre le fer tant qu'il est chaud","strike while the iron is hot","courant","Ils recrutent maintenant : il faut battre le fer tant qu'il est chaud.",""],
+  ["Ne mets pas tous tes œufs dans le même panier","don't put all your eggs in one basket","courant","Postule ailleurs aussi, ne mets pas tous tes œufs dans le même panier.",""],
+  ["Mieux vaut prévenir que guérir","better safe than sorry","courant","Prends un parapluie, mieux vaut prévenir que guérir.",""],
+  ["La nuit porte conseil","sleep on it","courant","Ne décide rien ce soir, la nuit porte conseil.",""],
+  ["Qui ne tente rien n'a rien","nothing ventured, nothing gained","courant","Envoie-lui un message, qui ne tente rien n'a rien !",""],
+  ["Garde la tête froide","keep a cool head","courant","Pendant l'oral, garde la tête froide.",""],
+  ["Tu vas y arriver","you'll manage it / you've got this","courant","C'est dur, mais tu vas y arriver.",""],
+  ["Fais pas l'idiot","don't do anything stupid","familier","Fais pas l'idiot, ne conduis pas après avoir bu.",""],
+  ["Il serait judicieux de…","it would be wise to…","soutenu","Il serait judicieux de consulter un avocat avant de signer.",""],
+  ["Je vous suggère de…","I suggest you…","soutenu","Je vous suggère de reformuler votre introduction.",""],
+  ["Je ne saurais trop vous recommander de…","I can't recommend strongly enough that you…","soutenu","Je ne saurais trop vous recommander de relire le contrat.","Elegant, emphatic advice."]
  ]}
 ]}
