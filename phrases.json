@@ -1,5 +1,5 @@
 {
-"total":573,
+"total":615,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -635,5 +635,51 @@
   ["Il serait judicieux de…","it would be wise to…","soutenu","Il serait judicieux de consulter un avocat avant de signer.",""],
   ["Je vous suggère de…","I suggest you…","soutenu","Je vous suggère de reformuler votre introduction.",""],
   ["Je ne saurais trop vous recommander de…","I can't recommend strongly enough that you…","soutenu","Je ne saurais trop vous recommander de relire le contrat.","Elegant, emphatic advice."]
+ ]},
+ {"d":"2026-12-04","t":"Café & resto","items":[
+  ["On se met en terrasse ?","shall we sit outside?","courant","Il fait beau, on se met en terrasse ?",""],
+  ["Un petit noir","an espresso","familier","Un petit noir et l'addition, s'il vous plaît.",""],
+  ["Une noisette","an espresso with a dash of milk","courant","Pour moi, une noisette, s'il vous plaît.",""],
+  ["Un déca","a decaf","courant","Je vais prendre un déca, sinon je ne vais pas dormir.",""],
+  ["Vous avez une table pour deux ?","have you got a table for two?","courant","Bonsoir, vous avez une table pour deux ?",""],
+  ["Qu'est-ce que vous me conseillez ?","what would you recommend?","courant","J'hésite… qu'est-ce que vous me conseillez ?",""],
+  ["La formule entrée-plat","the starter-and-main set menu","courant","Je vais prendre la formule entrée-plat à 18 euros.","Also « plat-dessert »."],
+  ["En accompagnement","as a side","courant","En accompagnement, vous avez des frites ou de la salade.",""],
+  ["Je suis allergique aux fruits à coque","I'm allergic to nuts","courant","Je suis allergique aux fruits à coque, il y en a dans ce plat ?",""],
+  ["Je peux emporter le reste ?","can I take the rest home?","courant","C'était trop copieux, je peux emporter le reste ?","« Doggy bag » is understood but less common."],
+  ["Le service est compris","service is included","courant","Le service est compris, mais on peut laisser un petit pourboire.","Tipping is optional in France."],
+  ["Ça a été ?","was everything all right?","familier","— Ça a été ? — Parfait, merci !","What waiters ask when clearing plates."],
+  ["Je me suis régalé","I really enjoyed it","courant","Merci, je me suis régalé !","Add -e for a woman."],
+  ["Une bonne petite adresse","a great little place","courant","Je connais une bonne petite adresse dans le Marais.",""],
+  ["Réserver une table","to book a table","courant","Je réserve une table pour huit personnes samedi.",""],
+  ["C'est bourratif","it's very filling / stodgy","familier","La raclette, c'est bon mais bourratif.",""],
+  ["Un boui-boui","a greasy spoon / little dive","familier","On a mangé dans un petit boui-boui délicieux.","Can be affectionate."],
+  ["On partage ?","shall we share?","courant","On prend deux desserts et on partage ?",""],
+  ["Un café gourmand","coffee with mini desserts","courant","En dessert, je prendrai un café gourmand.",""],
+  ["Je vais prendre la même chose","I'll have the same","courant","Ça a l'air bon, je vais prendre la même chose.",""],
+  ["Une carafe de rouge","a carafe of red","courant","Une carafe de rouge pour la table, s'il vous plaît.",""]
+ ]},
+ {"d":"2026-12-04","t":"Transports","items":[
+  ["Le RER","the Paris suburban rail","courant","Le RER B est encore en panne ce matin.",""],
+  ["Le pass Navigo","the Paris travel pass","courant","Mon employeur rembourse la moitié de mon pass Navigo.",""],
+  ["Valider son ticket","to validate one's ticket","courant","N'oublie pas de valider ton ticket en montant dans le bus.",""],
+  ["Se faire contrôler","to get one's ticket checked","courant","Je me suis fait contrôler deux fois cette semaine.",""],
+  ["Frauder","to dodge the fare","courant","Il fraude tous les jours, un jour il va se faire prendre.",""],
+  ["Les heures de pointe","rush hour","courant","Évite la ligne 13 aux heures de pointe.",""],
+  ["Être serrés comme des sardines","to be packed like sardines","familier","Dans le métro ce matin, on était serrés comme des sardines.",""],
+  ["Une correspondance","a connection / change","courant","Il y a une correspondance à Châtelet.",""],
+  ["Terminus, tout le monde descend","this train terminates here","courant","« Terminus, tout le monde descend ! »",""],
+  ["Un incident voyageur","a passenger incident","courant","Trafic interrompu à cause d'un incident voyageur.","Often a euphemism for something serious."],
+  ["Le dernier métro","the last metro","courant","Dépêche-toi, on va rater le dernier métro !",""],
+  ["Une trottinette électrique","an e-scooter","courant","Il va au boulot en trottinette électrique.",""],
+  ["Un Vélib'","a Paris hire bike","courant","On prend des Vélib' pour rentrer ?",""],
+  ["Le train part voie 7","the train leaves from platform 7","courant","Le TGV pour Marseille part voie 7.","« Le quai » is the physical platform."],
+  ["Une place côté fenêtre","a window seat","courant","Je préfère une place côté fenêtre.","« Côté couloir » = aisle."],
+  ["Faire du stop","to hitchhike","courant","Ils ont fait du stop jusqu'à Bordeaux.",""],
+  ["Se garer","to park","courant","Impossible de se garer dans ce quartier.",""],
+  ["Se prendre un PV","to get a parking ticket","familier","Je me suis pris un PV de 35 euros.","PV = procès-verbal."],
+  ["Le périph","the Paris ring road","familier","Le périph est complètement bouché.",""],
+  ["Rouler à vélo","to cycle","courant","Je roule à vélo depuis qu'il y a des pistes cyclables.",""],
+  ["Le permis de conduire","driving licence","courant","Je passe mon permis le mois prochain.","« Le permis » for short."]
  ]}
 ]}
