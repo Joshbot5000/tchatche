@@ -1,5 +1,5 @@
 {
-"total":615,
+"total":656,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -681,5 +681,50 @@
   ["Le périph","the Paris ring road","familier","Le périph est complètement bouché.",""],
   ["Rouler à vélo","to cycle","courant","Je roule à vélo depuis qu'il y a des pistes cyclables.",""],
   ["Le permis de conduire","driving licence","courant","Je passe mon permis le mois prochain.","« Le permis » for short."]
+ ]},
+ {"d":"2026-12-07","t":"Noël & fêtes","items":[
+  ["Joyeux Noël !","Merry Christmas!","courant","Joyeux Noël à toute la famille !",""],
+  ["Bonnes fêtes !","happy holidays!","courant","Bonnes fêtes, on se voit en janvier !","Covers Christmas and New Year."],
+  ["Le réveillon","Christmas Eve / New Year's Eve dinner","courant","On fait le réveillon chez mes grands-parents.","« Le réveillon du 31 » = New Year's Eve."],
+  ["Réveillonner","to celebrate Christmas Eve / New Year's Eve","courant","Vous réveillonnez où cette année ?",""],
+  ["Décorer le sapin","to decorate the tree","courant","On décore le sapin ce week-end, tu viens ?",""],
+  ["La bûche de Noël","the Yule log","courant","Ma mère fait une bûche de Noël au chocolat tous les ans.",""],
+  ["Le marché de Noël","the Christmas market","courant","On va boire du vin chaud au marché de Noël ?",""],
+  ["Le repas de Noël","Christmas dinner","courant","Le repas de Noël dure au moins quatre heures chez nous.",""],
+  ["Un cadeau de dernière minute","a last-minute present","courant","J'ai encore oublié, ce sera un cadeau de dernière minute.",""],
+  ["Un pull moche de Noël","a Christmas jumper","courant","Au bureau, on doit venir avec un pull moche de Noël.",""],
+  ["Revendre ses cadeaux","to resell one's presents","courant","Beaucoup de gens revendent leurs cadeaux dès le 25 décembre.",""],
+  ["Bonne année, bonne santé !","Happy New Year (and good health)!","courant","Bonne année, bonne santé, et plein de bonnes choses !","Standard New Year wish."],
+  ["Le jour de l'An","New Year's Day","courant","Le jour de l'An, tout est fermé.",""],
+  ["Le compte à rebours","the countdown","courant","Tout le monde crie le compte à rebours avant minuit.",""],
+  ["Prendre de bonnes résolutions","to make New Year's resolutions","courant","Cette année, j'ai pris de bonnes résolutions : moins de téléphone !",""],
+  ["Meilleurs vœux !","best wishes for the new year!","courant","Meilleurs vœux à vous et à votre famille !","Said throughout January."],
+  ["Présenter ses vœux","to give New Year's greetings","soutenu","Le directeur présentera ses vœux au personnel le 8 janvier.",""],
+  ["Tirer les rois","to share the Epiphany cake","courant","On tire les rois dimanche, j'ai acheté une galette.","Early January tradition: « la galette des rois »."],
+  ["Avoir la fève","to get the charm (and be king/queen)","courant","C'est moi qui ai eu la fève, je porte la couronne !",""],
+  ["Les étrennes","New Year's tips","courant","On donne des étrennes au gardien de l'immeuble.","Traditional tip to caretakers, postmen, etc."],
+  ["La trêve des confiseurs","the Christmas lull (in politics)","soutenu","Rien ne bougera avant la fin de la trêve des confiseurs.","Journalistic."]
+ ]},
+ {"d":"2026-12-07","t":"Santé & sport","items":[
+  ["J'ai la crève","I've got a stinking cold","familier","J'ai la crève, je reste au lit aujourd'hui.",""],
+  ["Être patraque","to be under the weather","familier","Je suis un peu patraque depuis hier.",""],
+  ["Couver quelque chose","to be coming down with something","courant","Je crois que je couve quelque chose.",""],
+  ["J'ai le nez qui coule","I've got a runny nose","courant","J'ai le nez qui coule depuis ce matin.",""],
+  ["Prendre froid","to catch a chill","courant","Mets une écharpe, tu vas prendre froid.",""],
+  ["Garder le lit","to stay in bed (ill)","courant","Le médecin m'a dit de garder le lit trois jours.",""],
+  ["Malade comme un chien","sick as a dog","familier","J'ai mangé des huîtres pas fraîches, j'étais malade comme un chien.",""],
+  ["La carte Vitale","the French health insurance card","courant","N'oubliez pas votre carte Vitale.",""],
+  ["Le généraliste","the GP","courant","Il faut d'abord passer par ton généraliste.",""],
+  ["Se faire vacciner","to get vaccinated","courant","Je me suis fait vacciner contre la grippe.",""],
+  ["Se fouler la cheville","to sprain one's ankle","courant","Je me suis foulé la cheville en courant.",""],
+  ["Avoir un claquage","to pull a muscle","courant","Il est sorti du match avec un claquage.",""],
+  ["Le kiné","the physio","courant","J'ai dix séances de kiné pour mon genou.","Short for « kinésithérapeute »."],
+  ["Reprendre le sport","to get back into exercise","courant","Je reprends le sport en janvier, promis.",""],
+  ["Faire des abdos","to do sit-ups / abs","courant","Je fais des abdos tous les matins.",""],
+  ["Faire des étirements","to stretch","courant","N'oublie pas de faire des étirements après la course.",""],
+  ["Se dépenser","to burn off energy","courant","Les enfants ont besoin de se dépenser.",""],
+  ["Courir un semi","to run a half marathon","familier","Je cours un semi en avril, je m'entraîne.",""],
+  ["Être en convalescence","to be convalescing","soutenu","Après l'opération, il est en convalescence chez ses parents.",""],
+  ["Être vite essoufflé","to get out of breath quickly","courant","Je suis vite essoufflé dans les escaliers, je dois reprendre le sport.",""]
  ]}
 ]}
