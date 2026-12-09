@@ -1,5 +1,5 @@
 {
-"total":656,
+"total":698,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -726,5 +726,51 @@
   ["Courir un semi","to run a half marathon","familier","Je cours un semi en avril, je m'entraîne.",""],
   ["Être en convalescence","to be convalescing","soutenu","Après l'opération, il est en convalescence chez ses parents.",""],
   ["Être vite essoufflé","to get out of breath quickly","courant","Je suis vite essoufflé dans les escaliers, je dois reprendre le sport.",""]
+ ]},
+ {"d":"2026-12-09","t":"Argent & shopping","items":[
+  ["Les cabines d'essayage","the fitting rooms","courant","Les cabines d'essayage sont au fond du magasin.",""],
+  ["Ça taille petit","it runs small","courant","Prends une taille au-dessus, ça taille petit.","Opposite: « ça taille grand »."],
+  ["Vous l'avez en 38 ?","do you have it in a 38?","courant","Il est joli, vous l'avez en 38 ?","French sizes: 38 ≈ UK 10."],
+  ["C'est une affaire !","it's a bargain!","courant","Un manteau en laine à 40 euros ? C'est une affaire !",""],
+  ["Faire du lèche-vitrines","to go window-shopping","courant","On n'a rien acheté, on a juste fait du lèche-vitrines.",""],
+  ["Craquer pour…","to give in and buy…","familier","Je n'aurais pas dû, mais j'ai craqué pour ces bottes.",""],
+  ["Ça coûte la peau des fesses","it costs an arm and a leg","familier","Les billets pour ce concert coûtent la peau des fesses.","Rude but very common."],
+  ["Hors de prix","outrageously expensive","courant","Les restos dans ce quartier sont hors de prix.",""],
+  ["Un bon rapport qualité-prix","good value for money","courant","Ce n'est pas le moins cher, mais c'est un bon rapport qualité-prix.",""],
+  ["En promo","on offer","familier","Les jeans sont en promo cette semaine.","Short for « en promotion »."],
+  ["Un code promo","a discount code","courant","J'ai un code promo de 20 % pour ton site.",""],
+  ["Je voudrais l'échanger","I'd like to exchange it","courant","Il est trop grand, je voudrais l'échanger.",""],
+  ["Le ticket de caisse","the receipt","courant","Gardez bien le ticket de caisse pour un échange.",""],
+  ["Payer en plusieurs fois","to pay in instalments","courant","On peut payer en trois fois sans frais.",""],
+  ["Une friperie","a vintage / second-hand clothes shop","courant","J'ai trouvé cette veste dans une friperie.",""],
+  ["Acheter d'occasion","to buy second-hand","courant","J'achète presque tout d'occasion sur Vinted.",""],
+  ["Une arnaque","a rip-off / scam","courant","Cinq euros la bouteille d'eau ? C'est une arnaque.",""],
+  ["Se faire avoir","to get ripped off / conned","familier","Je me suis fait avoir, le téléphone était faux.",""],
+  ["Faire chauffer la carte bleue","to splash the cash","familier","Pendant les soldes, elle a fait chauffer la carte bleue.","« La CB » = bank card."],
+  ["Être dépensier","to be a big spender","courant","Il est très dépensier, il n'a jamais un sou de côté.","« Dépensière » for a woman."],
+  ["Ça part vite","it's selling fast","courant","Ces baskets, ça part vite, il n'en reste que deux paires.",""]
+ ]},
+ {"d":"2026-12-09","t":"Voyages","items":[
+  ["Le décalage horaire","jet lag / the time difference","courant","Avec le décalage horaire, je n'ai pas dormi de la nuit.",""],
+  ["Être décalé","to be jet-lagged / out of sync","familier","Je suis complètement décalé depuis mon retour de New York.",""],
+  ["Faire escale","to stop over","courant","On fait escale à Dubaï avant Bangkok.",""],
+  ["Rater sa correspondance","to miss one's connection","courant","Le vol avait du retard, j'ai raté ma correspondance.",""],
+  ["Enregistrer ses bagages","to check in one's luggage","courant","Il faut enregistrer ses bagages deux heures avant.",""],
+  ["Un bagage cabine","hand luggage","courant","Je ne prends qu'un bagage cabine pour le week-end.",""],
+  ["Le vol a été annulé","the flight was cancelled","courant","Le vol a été annulé à cause de la grève des contrôleurs.",""],
+  ["Faire un road trip","to go on a road trip","familier","Cet été, on fait un road trip en Bretagne.",""],
+  ["Un trou perdu","the middle of nowhere","familier","Ses grands-parents vivent dans un trou perdu, sans réseau.",""],
+  ["Hors des sentiers battus","off the beaten track","courant","On cherche des endroits hors des sentiers battus.",""],
+  ["Un piège à touristes","a tourist trap","courant","Ce resto près de la tour Eiffel, c'est un piège à touristes.",""],
+  ["Loger chez l'habitant","to stay with locals","courant","En Italie, on a logé chez l'habitant.",""],
+  ["Une auberge de jeunesse","a youth hostel","courant","On a dormi en auberge de jeunesse pour économiser.",""],
+  ["Partir sac au dos","to go backpacking","courant","Après mon diplôme, je pars sac au dos en Amérique du Sud.",""],
+  ["Le dépaysement","a complete change of scene","courant","Le Maroc, c'est le dépaysement assuré à trois heures de Paris.",""],
+  ["Avoir la bougeotte","to have itchy feet","familier","Elle a la bougeotte, elle ne reste jamais plus d'un an au même endroit.",""],
+  ["Mon passeport est périmé","my passport has expired","courant","Zut, mon passeport est périmé depuis deux mois !",""],
+  ["Partir au ski","to go skiing","courant","On part au ski dans les Alpes en février.",""],
+  ["Faire un tour","to have a look around / go for a wander","courant","On a fait un tour dans la vieille ville avant le dîner.",""],
+  ["Prendre l'avion","to fly","courant","J'essaie de prendre moins l'avion et plus le train.",""],
+  ["Avoir le mal de mer","to be seasick","courant","J'ai eu le mal de mer pendant toute la traversée.",""]
  ]}
 ]}
