@@ -1,5 +1,5 @@
 {
-"total":698,
+"total":740,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -772,5 +772,51 @@
   ["Faire un tour","to have a look around / go for a wander","courant","On a fait un tour dans la vieille ville avant le dîner.",""],
   ["Prendre l'avion","to fly","courant","J'essaie de prendre moins l'avion et plus le train.",""],
   ["Avoir le mal de mer","to be seasick","courant","J'ai eu le mal de mer pendant toute la traversée.",""]
+ ]},
+ {"d":"2026-12-11","t":"Textos","items":[
+  ["ptdr","LOL / dying","argot","Ta photo ptdr 😂","« Pété de rire »; stronger than mdr."],
+  ["jpp","I can't anymore (laughing or exhausted)","argot","Encore une réunion à 18 h, jpp.","« J'en peux plus »."],
+  ["osef","who cares","argot","Il a reliké sa story ? osef.","« On s'en fout »; a bit rude."],
+  ["mtn","now","familier","Je pars mtn, j'arrive dans 10 min.","« Maintenant »."],
+  ["rdv","meeting / see you at","familier","rdv 19 h devant le ciné ?","« Rendez-vous »."],
+  ["auj","today","familier","T'es libre auj ?","« Aujourd'hui »."],
+  ["dac","OK","familier","dac, à tout à l'heure !","« D'accord »."],
+  ["vrmt","really","familier","C'était vrmt sympa hier.","« Vraiment »."],
+  ["jtm","love you","familier","Bonne nuit, jtm ❤️","« Je t'aime »; between partners, family, close friends."],
+  ["stv","if you want","familier","On peut se voir demain stv.","« Si tu veux »."],
+  ["cv ?","how's it going?","familier","cv ? t'as passé une bonne journée ?","« Ça va ? »"],
+  ["oklm","chilling / taking it easy","argot","Dimanche oklm sur le canapé.","« Au calme »."],
+  ["bg","hottie / legend","familier","Merci bg, t'es au top !","« Beau gosse »; often just friendly."],
+  ["tt","all / everything","familier","Merci à tt le monde pour hier !","« Tout »."],
+  ["Laisser quelqu'un en vu","to leave someone on read","familier","Ça fait deux jours qu'elle me laisse en vu.","Also « mettre un vu »."],
+  ["Mettre un pouce","to react with a thumbs-up","familier","Il a juste mis un pouce à mon long message…",""],
+  ["Je t'ajoute au groupe","I'll add you to the group chat","courant","Je t'ajoute au groupe WhatsApp de la soirée.",""],
+  ["Envoie-moi un texto quand tu es rentré","text me when you're home","courant","Envoie-moi un texto quand tu es rentré, d'accord ?","Add -e for a woman."],
+  ["Je suis en train d'écrire…","I'm typing…","courant","Attends, je suis en train d'écrire un long message.",""],
+  ["Répondre en MP","to reply by private message","familier","Je te réponds en MP, pas sur le groupe.","MP = message privé (DM)."],
+  ["Un vocal de cinq minutes","a five-minute voice note","familier","Elle m'a envoyé un vocal de cinq minutes pour me raconter sa soirée.",""]
+ ]},
+ {"d":"2026-12-11","t":"Études & droit","items":[
+  ["La fac","uni","familier","Je suis à la fac jusqu'à 18 h.","Short for « faculté »."],
+  ["Un amphi","a lecture theatre","familier","L'amphi était plein pour le cours de droit constitutionnel.",""],
+  ["Sécher un cours","to skip a class","familier","J'ai séché le TD de ce matin, tu peux me passer tes notes ?",""],
+  ["Une fiche d'arrêt","a case note","courant","Pour le TD, il faut faire une fiche d'arrêt sur Perruche.","Facts, procedure, question of law, solution."],
+  ["Un commentaire d'arrêt","a case commentary","courant","Le partiel, c'était un commentaire d'arrêt de trois heures.",""],
+  ["Une dissert","an essay","familier","J'ai une dissert de droit administratif à rendre lundi.","Short for « dissertation »."],
+  ["Un cas pratique","a problem question","courant","En droit des obligations, on a eu un cas pratique très long.",""],
+  ["Le plan en deux parties","the two-part essay structure","courant","En droit, on attend toujours un plan en deux parties.","I. A/B, II. A/B, a French law-school staple."],
+  ["Les rattrapages","resits","courant","Si je rate le partiel, je passe aux rattrapages en juin.",""],
+  ["Valider son année","to pass the year","courant","Il me manque une matière pour valider mon année.",""],
+  ["Avoir la moyenne","to get a pass mark","courant","J'ai eu 11, j'ai la moyenne !","10/20 is the pass mark."],
+  ["Bachoter","to cram","familier","Il a bachoté toute la nuit avant l'examen.",""],
+  ["Faire une nuit blanche","to pull an all-nighter","courant","J'ai fait une nuit blanche pour finir mon mémoire.",""],
+  ["La BU","the university library","familier","On se retrouve à la BU pour réviser ?","« Bibliothèque universitaire »."],
+  ["Être en L3","to be in third year (of a degree)","courant","Je suis en L3 de droit à Assas.","L1–L3 = licence; M1–M2 = master."],
+  ["Passer le CRFPA","to take the bar school entrance exam","courant","Elle prépare le CRFPA pour devenir avocate.","Entry exam for the French bar schools."],
+  ["Le grand oral","the final oral exam","courant","Le grand oral du CRFPA porte sur les libertés fondamentales.",""],
+  ["Un exposé","a presentation","courant","On a un exposé à faire à deux sur la responsabilité du fait des choses.",""],
+  ["Un revirement de jurisprudence","a reversal of case law","soutenu","Cet arrêt marque un revirement de jurisprudence.","Like the UK Supreme Court departing from a precedent."],
+  ["La portée de l'arrêt","the significance of the judgment","soutenu","Dans la deuxième partie, analysez la portée de l'arrêt.",""],
+  ["La doctrine","academic legal commentary","soutenu","Une partie de la doctrine critique cette solution.","Scholars' writing, as opposed to case law."]
  ]}
 ]}
