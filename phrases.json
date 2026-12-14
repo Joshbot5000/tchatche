@@ -1,5 +1,5 @@
 {
-"total":740,
+"total":779,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -89,7 +89,6 @@
   ["Un rencard","a date","familier","Il a un rencard samedi avec une fille de l'appli.","Also spelled « rancard »."],
   ["Je crois que tu lui plais","I think he / she fancies you","courant","Il te regarde tout le temps, je crois que tu lui plais.","« Plaire à » = to be attractive to."],
   ["Le courant passe bien","we really click","courant","Avec lui, le courant est tout de suite bien passé.",""],
-  ["Avoir le coup de foudre","to fall in love at first sight","courant","Ils ont eu le coup de foudre au premier rendez-vous.",""],
   ["Il n'est pas mon genre","he's not my type","courant","Il est sympa, mais il n'est pas mon genre.",""],
   ["Je ne cherche rien de sérieux","I'm not looking for anything serious","courant","Je préfère être honnête : je ne cherche rien de sérieux.","Opposite: « je cherche une relation sérieuse »."],
   ["Un plan cul","a hook-up / friends with benefits","argot","Pour lui, c'était juste un plan cul.","Vulgar; only with close friends."],
@@ -418,7 +417,6 @@
   ["Je suis plutôt pour","I'm broadly in favour","courant","La semaine de quatre jours ? Je suis plutôt pour.","« Plutôt contre » = rather against."],
   ["Il me semble que…","it seems to me that…","courant","Il me semble que tu exagères un peu.",""],
   ["J'ai l'impression que…","I get the feeling that…","courant","J'ai l'impression qu'il ne nous dit pas tout.",""],
-  ["Ça ne casse pas trois pattes à un canard","it's nothing to write home about","familier","Le concert était sympa, mais ça ne cassait pas trois pattes à un canard.",""],
   ["Je ne partage pas votre point de vue","I don't share your view","soutenu","Je ne partage pas votre point de vue sur la question.","Polite disagreement in meetings or seminars."],
   ["Il est indéniable que…","it is undeniable that…","soutenu","Il est indéniable que la situation s'est améliorée.","Takes the indicative."],
   ["Je suis intimement convaincu que…","I firmly believe that…","soutenu","Je suis intimement convaincu que cette décision est juste.","« L'intime conviction » is also the standard of proof for French juries."]
@@ -818,5 +816,50 @@
   ["Un revirement de jurisprudence","a reversal of case law","soutenu","Cet arrêt marque un revirement de jurisprudence.","Like the UK Supreme Court departing from a precedent."],
   ["La portée de l'arrêt","the significance of the judgment","soutenu","Dans la deuxième partie, analysez la portée de l'arrêt.",""],
   ["La doctrine","academic legal commentary","soutenu","Une partie de la doctrine critique cette solution.","Scholars' writing, as opposed to case law."]
+ ]},
+ {"d":"2026-12-14","t":"Expressions imagées","items":[
+  ["Coûter les yeux de la tête","to cost an arm and a leg","courant","Ce sac coûte les yeux de la tête.",""],
+  ["Avoir la grosse tête","to be big-headed","familier","Depuis sa promotion, il a la grosse tête.",""],
+  ["Avoir le cœur sur la main","to be very generous","courant","Ma grand-mère a le cœur sur la main.",""],
+  ["Une poule mouillée","a wimp / scaredy-cat","familier","Allez, saute ! Ne fais pas ta poule mouillée.",""],
+  ["Avoir un chat dans la gorge","to have a frog in one's throat","courant","Excusez-moi, j'ai un chat dans la gorge.","A cat, not a frog, in French!"],
+  ["Donner sa langue au chat","to give up guessing","courant","Je ne trouve pas, je donne ma langue au chat.",""],
+  ["Avoir une faim de loup","to be starving","courant","Après le match, j'avais une faim de loup.",""],
+  ["Quand les poules auront des dents","when pigs fly","courant","Lui, ranger sa chambre ? Quand les poules auront des dents !",""],
+  ["Tirer les vers du nez à quelqu'un","to worm information out of someone","courant","Elle m'a tiré les vers du nez sur la fête surprise.",""],
+  ["Mettre la charrue avant les bœufs","to put the cart before the horse","courant","Acheter les meubles avant d'avoir l'appart, c'est mettre la charrue avant les bœufs.",""],
+  ["Tourner autour du pot","to beat about the bush","courant","Arrête de tourner autour du pot et dis-moi ce qui se passe.",""],
+  ["Prendre la mouche","to take offence easily","courant","C'était une blague, ne prends pas la mouche !",""],
+  ["Être au bout du rouleau","to be at the end of one's rope","familier","Avec trois enfants malades, elle est au bout du rouleau.",""],
+  ["Les carottes sont cuites","it's all over / we're done for","familier","Il reste deux minutes et on perd 3-0, les carottes sont cuites.",""],
+  ["Mettre de l'eau dans son vin","to tone things down / compromise","courant","Les deux camps ont dû mettre de l'eau dans leur vin.",""],
+  ["Faire d'une pierre deux coups","to kill two birds with one stone","courant","Je passe à la banque en allant à la fac, d'une pierre deux coups.",""],
+  ["Être dans la lune","to have one's head in the clouds","courant","Tu m'écoutes ? Tu es encore dans la lune.",""],
+  ["Avoir un trou de mémoire","to have a mental blank","courant","J'ai eu un trou de mémoire pendant l'oral.",""],
+  ["Être myope comme une taupe","to be as blind as a bat","courant","Sans mes lunettes, je suis myope comme une taupe.",""],
+  ["Avoir le bourdon","to feel down","familier","Le dimanche soir, j'ai souvent le bourdon.",""]
+ ]},
+ {"d":"2026-12-14","t":"Séries, films & musique","items":[
+  ["Être accro à une série","to be hooked on a series","familier","Je suis accro à cette série, j'ai tout regardé en trois jours.",""],
+  ["La saison 2 sort quand ?","when's season 2 out?","courant","J'ai fini la série, la saison 2 sort quand ?",""],
+  ["Un cliffhanger de fou","a crazy cliffhanger","familier","La saison se termine sur un cliffhanger de fou.",""],
+  ["Regarder en streaming","to stream","courant","On le regarde en streaming ce soir ?",""],
+  ["Passer le générique","to skip the intro","courant","Passe le générique, on l'a déjà vu dix fois.","« Le générique de fin » = end credits."],
+  ["La bande-annonce","the trailer","courant","Tu as vu la bande-annonce du nouveau Dune ?",""],
+  ["Sortir en salle","to come out in cinemas","courant","Le film sort en salle le 18 décembre.",""],
+  ["Un film d'auteur","an arthouse film","courant","Je préfère les films d'auteur aux grosses productions.",""],
+  ["Un film culte","a cult film","courant","« La Haine », c'est un film culte en France.",""],
+  ["Une scène culte","an iconic scene","courant","Tout le monde connaît cette scène culte du dîner.",""],
+  ["Faire un carton","to be a huge hit","familier","Son dernier film a fait un carton au box-office.","Also « cartonner »."],
+  ["Faire un bide","to flop","familier","Malgré le casting, le film a fait un bide.",""],
+  ["Le doublage","the dubbing","courant","Le doublage est horrible, regardons en VO.",""],
+  ["Je me suis endormi devant","I fell asleep in front of it","familier","Le film était tellement lent que je me suis endormi devant.",""],
+  ["Un tube","a hit song","familier","Ce tube passe à la radio toutes les heures.",""],
+  ["Ça me reste en tête","it's stuck in my head","courant","Cette chanson me reste en tête depuis ce matin.",""],
+  ["Chanter faux","to sing out of tune","courant","J'adore le karaoké, même si je chante faux.",""],
+  ["Avoir l'oreille musicale","to have a good ear","courant","Elle a l'oreille musicale, elle rejoue tout au piano.",""],
+  ["La Fête de la musique","the 21 June music festival","courant","Pour la Fête de la musique, il y a des concerts dans toutes les rues.",""],
+  ["Des critiques dithyrambiques","rave reviews","soutenu","Le film a reçu des critiques dithyrambiques à Cannes.",""],
+  ["Un huis clos","a film set in a single location","soutenu","Ce huis clos se passe entièrement dans un ascenseur.","Also: a hearing held in private, in legal French."]
  ]}
 ]}
