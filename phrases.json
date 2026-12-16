@@ -1,5 +1,5 @@
 {
-"total":779,
+"total":820,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -861,5 +861,52 @@
   ["La Fête de la musique","the 21 June music festival","courant","Pour la Fête de la musique, il y a des concerts dans toutes les rues.",""],
   ["Des critiques dithyrambiques","rave reviews","soutenu","Le film a reçu des critiques dithyrambiques à Cannes.",""],
   ["Un huis clos","a film set in a single location","soutenu","Ce huis clos se passe entièrement dans un ascenseur.","Also: a hearing held in private, in legal French."]
+ ]},
+ {"d":"2026-12-16","t":"Mots de l'oral","items":[
+  ["…, quoi","…, you know / basically","familier","C'était sympa, mais un peu long, quoi.","Tag at the end of a sentence."],
+  ["Ben ouais","well, yeah","familier","— Tu viens ce soir ? — Ben ouais !",""],
+  ["Ah ouais ?","oh yeah? / really?","familier","— Je pars vivre à Lyon. — Ah ouais ? Depuis quand ?",""],
+  ["Le machin","the thingy","familier","Passe-moi le machin, là, pour ouvrir les bouteilles.","Also « le truc », « le bidule »."],
+  ["Machin","whatshisname / whatshername","familier","J'ai croisé Machin, tu sais, le copain de Léa.","Also « Machin-Chose »."],
+  ["Vas-y","go on / come on","familier","Vas-y, raconte !","Also impatient: « Vas-y, dépêche-toi ! »"],
+  ["Allez, j'y vais !","right, I'm off!","familier","Allez, j'y vais, à demain !","« Allez » also means « come on »."],
+  ["Nickel","perfect / spot on","familier","Ton appart est nickel, bravo !",""],
+  ["Sinon,…","anyway… / otherwise…","familier","Sinon, ça va, toi ? Le boulot ?","Used to change the subject."],
+  ["Pas mal","not bad / pretty good","familier","— Le film ? — Pas mal, sans plus.","Often quite positive."],
+  ["Ah bah voilà !","there you go!","familier","Tu l'as retrouvé ? Ah bah voilà !",""],
+  ["Je dis pas non","I wouldn't say no","familier","Un petit café ? Je dis pas non.",""],
+  ["Bah non","well, no / obviously not","familier","— Tu as fini ? — Bah non, j'ai à peine commencé.",""],
+  ["Sans plus","nothing special","familier","Le resto était bien, sans plus.",""]
+ ]},
+ {"d":"2026-12-16","t":"Politesse & excuses","items":[
+  ["Je suis navré","I'm terribly sorry","soutenu","Je suis navré, mais le dossier est incomplet.","« Navrée » for a woman."],
+  ["Toutes mes excuses","my apologies","soutenu","Toutes mes excuses pour ce retard.",""],
+  ["Veuillez m'excuser","please excuse me","soutenu","Veuillez m'excuser, je dois prendre cet appel.",""],
+  ["Désolé pour le dérangement","sorry for the inconvenience","courant","Désolé pour le dérangement, je cherche le bureau 204.",""],
+  ["Je ne l'ai pas fait exprès","I didn't do it on purpose","courant","Pardon, je ne l'ai pas fait exprès !",""],
+  ["Ça ne se reproduira plus","it won't happen again","courant","Je suis désolé, ça ne se reproduira plus.",""],
+  ["Sans rancune","no hard feelings","courant","On s'est un peu emportés hier… sans rancune ?",""],
+  ["Il n'y a pas de mal","no harm done","courant","— Oh pardon, je vous ai bousculé ! — Il n'y a pas de mal.",""],
+  ["C'est moi qui vous remercie","thank you (it's me who should thank you)","courant","— Merci pour votre aide. — C'est moi qui vous remercie.",""],
+  ["Je vous remercie infiniment","thank you so very much","soutenu","Je vous remercie infiniment pour votre patience.",""],
+  ["Ne vous dérangez pas","please don't trouble yourself","courant","Ne vous dérangez pas, je connais le chemin.",""],
+  ["Je ne voudrais pas abuser","I don't want to impose","courant","Je ne voudrais pas abuser, mais tu pourrais m'héberger une nuit ?",""],
+  ["Si ça ne vous dérange pas","if you don't mind","courant","Si ça ne vous dérange pas, je vais ouvrir la fenêtre.",""],
+  ["Ça me gêne un peu de te demander ça","I feel a bit awkward asking you this","courant","Ça me gêne un peu de te demander ça, mais tu peux me prêter 20 euros ?",""],
+  ["Au plaisir !","hope to see you again!","courant","Merci pour tout, au plaisir !","Short for « au plaisir de vous revoir »."],
+  ["Mes condoléances","my condolences","courant","Je viens d'apprendre pour ton grand-père, mes condoléances.",""],
+  ["Je compatis","I sympathise","courant","Trois heures de retard ? Je compatis.","Also used lightly, half-jokingly."],
+  ["Merci d'avance","thanks in advance","courant","Merci d'avance pour ton aide !",""],
+  ["Il n'y a pas de quoi","don't mention it","courant","— Merci de m'avoir attendu. — Il n'y a pas de quoi.",""],
+  ["Pardon de vous interrompre","sorry to interrupt","courant","Pardon de vous interrompre, mais le taxi est arrivé.",""]
+ ]},
+ {"d":"2026-12-16","t":"Mots de l'oral","items":[
+  ["Mine de rien","actually / believe it or not","familier","Mine de rien, on a fait vingt kilomètres aujourd'hui.","Something bigger than it looks."],
+  ["Et tout et tout","and all that","familier","Il y avait des bougies, de la musique, et tout et tout.",""],
+  ["Tu vois le truc ?","you know what I mean?","familier","C'est un style un peu rétro, tu vois le truc ?",""],
+  ["Oh là là","oh dear / oh my","familier","Oh là là, j'ai oublié mes clés !","Not « ooh la la » in the English sense."],
+  ["Ça va le faire","it'll be fine / we'll make it","familier","On a vingt minutes pour arriver ? Ça va le faire.",""],
+  ["…ou pas","…or not (ironic)","familier","Je vais me coucher tôt ce soir… ou pas.",""],
+  ["Pour de vrai ?","for real?","familier","Tu as démissionné ? Pour de vrai ?",""]
  ]}
 ]}
