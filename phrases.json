@@ -1,5 +1,5 @@
 {
-"total":820,
+"total":860,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -908,5 +908,49 @@
   ["Ça va le faire","it'll be fine / we'll make it","familier","On a vingt minutes pour arriver ? Ça va le faire.",""],
   ["…ou pas","…or not (ironic)","familier","Je vais me coucher tôt ce soir… ou pas.",""],
   ["Pour de vrai ?","for real?","familier","Tu as démissionné ? Pour de vrai ?",""]
+ ]},
+ {"d":"2026-12-18","t":"Météo","items":[
+  ["On se les gèle","it's bloody freezing","familier","Ferme la fenêtre, on se les gèle !","A bit crude."],
+  ["Un temps à ne pas mettre un chien dehors","weather not fit for a dog","courant","Reste au chaud, c'est un temps à ne pas mettre un chien dehors.",""],
+  ["Il y a du verglas","there's black ice","courant","Attention sur la route, il y a du verglas.",""],
+  ["Il bruine","it's drizzling","courant","Il bruine depuis ce matin, c'est déprimant.",""],
+  ["Une éclaircie","a sunny spell","courant","On attend une éclaircie pour sortir.",""],
+  ["Ça se rafraîchit","it's getting cooler","courant","Ça se rafraîchit le soir, prends une veste.",""],
+  ["On crève de chaud","we're boiling","familier","Il n'y a pas de clim, on crève de chaud dans ce bureau.",""],
+  ["Il fait doux","it's mild","courant","Il fait doux pour un mois de décembre.",""],
+  ["Le ciel est couvert","it's overcast","courant","Le ciel est couvert, mais il ne devrait pas pleuvoir.",""],
+  ["Il y a du brouillard","it's foggy","courant","Il y a tellement de brouillard qu'on ne voit rien.",""],
+  ["Être trempé jusqu'aux os","to be soaked to the skin","courant","J'ai oublié mon parapluie, je suis trempé jusqu'aux os.",""],
+  ["Les prévisions météo","the weather forecast","courant","D'après les prévisions météo, il neigera ce week-end.","Everyday: « la météo »."],
+  ["Une vague de froid","a cold snap","courant","Une vague de froid touche tout le nord du pays.",""],
+  ["Il grêle","it's hailing","courant","Il grêle, rentre les plantes !",""],
+  ["Prendre une averse","to get caught in a shower","courant","On a pris une averse en sortant du métro.",""],
+  ["Le temps se gâte","the weather's turning","courant","Rentrons, le temps se gâte.",""],
+  ["En plein cagnard","in the blazing sun","familier","On a attendu une heure en plein cagnard.",""],
+  ["Une chaleur écrasante","a stifling heat","courant","Une chaleur écrasante s'est abattue sur la ville.",""],
+  ["Un ciel radieux","a glorious clear sky","soutenu","Le mariage s'est déroulé sous un ciel radieux.",""]
+ ]},
+ {"d":"2026-12-18","t":"Famille & amis","items":[
+  ["Mon cousin germain","my first cousin","courant","Je vais passer Noël chez mon cousin germain.",""],
+  ["Ma belle-sœur","my sister-in-law","courant","Ma belle-sœur est infirmière à Lille.","Also a stepsister, depending on context."],
+  ["Mon demi-frère","my half-brother","courant","Mon demi-frère a dix ans de moins que moi.","Also used for a stepbrother."],
+  ["Une famille recomposée","a blended family","courant","On est une famille recomposée, j'ai trois demi-sœurs.",""],
+  ["Le petit dernier","the youngest (child)","familier","Le petit dernier vient d'entrer au collège.",""],
+  ["L'aîné","the eldest","courant","C'est moi l'aîné, j'ai deux petites sœurs.","« L'aînée » for a girl."],
+  ["Être le chouchou","to be the favourite","familier","Ton frère a toujours été le chouchou de Mamie.",""],
+  ["Tel père, tel fils","like father, like son","courant","Lui aussi adore le rugby : tel père, tel fils.",""],
+  ["C'est tout le portrait de sa mère","she's the spitting image of her mother","courant","Regarde-la, c'est tout le portrait de sa mère !",""],
+  ["Mon parrain","my godfather","courant","Mon parrain m'offre toujours des livres.","« Ma marraine » = godmother."],
+  ["Une amie d'enfance","a childhood friend","courant","Je pars en vacances avec une amie d'enfance.",""],
+  ["Être comme les deux doigts de la main","to be thick as thieves","courant","Ces deux-là sont comme les deux doigts de la main.",""],
+  ["Les liens du sang","blood ties","courant","On ne choisit pas sa famille, ce sont les liens du sang.",""],
+  ["Tonton","uncle (affectionate)","familier","Tonton Paul vient dîner dimanche.","« Tata » / « tatie » = auntie."],
+  ["Mamie","granny","familier","On va chez Mamie pour les vacances.","« Papi » = grandad."],
+  ["Couper les ponts","to cut ties","courant","Il a coupé les ponts avec sa famille il y a des années.",""],
+  ["Être sur la même longueur d'onde","to be on the same wavelength","courant","Avec elle, on est toujours sur la même longueur d'onde.",""],
+  ["Un ami de longue date","a long-standing friend","courant","C'est un ami de longue date, on se connaît depuis le lycée.",""],
+  ["Se serrer les coudes","to stick together","courant","Dans les moments difficiles, on se serre les coudes.",""],
+  ["Mes proches","my loved ones / close ones","courant","J'ai passé les fêtes avec mes proches.",""],
+  ["Faire la bise","to greet with a kiss on the cheek","courant","Ici, on fait deux bises, mais à Montpellier c'est trois !","The number varies by region."]
  ]}
 ]}
