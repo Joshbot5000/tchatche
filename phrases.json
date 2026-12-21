@@ -1,5 +1,5 @@
 {
-"total":860,
+"total":902,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -952,5 +952,51 @@
   ["Se serrer les coudes","to stick together","courant","Dans les moments difficiles, on se serre les coudes.",""],
   ["Mes proches","my loved ones / close ones","courant","J'ai passé les fêtes avec mes proches.",""],
   ["Faire la bise","to greet with a kiss on the cheek","courant","Ici, on fait deux bises, mais à Montpellier c'est trois !","The number varies by region."]
+ ]},
+ {"d":"2026-12-21","t":"Démarches & administratif","items":[
+  ["Votre dossier est incomplet","your application is incomplete","courant","Votre dossier est incomplet, il manque un justificatif de domicile.","Dreaded phrase at any French office."],
+  ["Une pièce justificative","a supporting document","courant","Merci de joindre toutes les pièces justificatives.",""],
+  ["Un acte de naissance","a birth certificate","courant","Il faut un acte de naissance de moins de trois mois.",""],
+  ["Une traduction assermentée","a certified translation","courant","Mon diplôme anglais doit avoir une traduction assermentée.",""],
+  ["Le guichet","the counter / desk","courant","Adressez-vous au guichet numéro 3.",""],
+  ["Ce n'est pas le bon service","it's the wrong department","courant","Désolé, ce n'est pas le bon service, il faut aller au deuxième étage.",""],
+  ["On me renvoie d'un service à l'autre","I'm being passed from pillar to post","courant","Ça fait trois semaines qu'on me renvoie d'un service à l'autre.",""],
+  ["La paperasse","paperwork / red tape","familier","Je déteste la paperasse française.",""],
+  ["Mon numéro de sécurité sociale","my social security number","courant","Vous pouvez me donner votre numéro de sécurité sociale ?",""],
+  ["Faire sa déclaration d'impôts","to file one's tax return","courant","N'oublie pas de faire ta déclaration d'impôts avant juin.",""],
+  ["Un avis d'imposition","a tax notice","courant","Pour le dossier, il faut votre dernier avis d'imposition.","Often required to rent a flat."],
+  ["Un récépissé","a receipt / acknowledgement slip","soutenu","Conservez ce récépissé en attendant votre titre de séjour.",""],
+  ["Envoyer en recommandé","to send by recorded delivery","courant","Envoie ta lettre de résiliation en recommandé avec accusé de réception.",""],
+  ["Une procuration","a proxy / power of attorney","courant","Je ne serai pas là pour voter, j'ai fait une procuration.",""],
+  ["Être en règle","to have one's papers in order","courant","Vérifiez que vous êtes en règle avant de partir.",""],
+  ["Renouveler son titre de séjour","to renew one's residence permit","courant","Je dois renouveler mon titre de séjour deux mois avant l'expiration.",""],
+  ["Un formulaire Cerfa","an official government form","courant","Il faut remplir le formulaire Cerfa et le signer.",""],
+  ["Ça prend des plombes","it takes ages","argot","À la préfecture, ça prend des plombes.",""],
+  ["La mairie","the town hall","courant","Pour la carte d'identité, prends rendez-vous à la mairie.",""],
+  ["Le délai de traitement","the processing time","courant","Le délai de traitement est de six à huit semaines.",""],
+  ["Faire valoir ses droits","to assert one's rights","soutenu","Elle a pris un avocat pour faire valoir ses droits.",""]
+ ]},
+ {"d":"2026-12-21","t":"Problèmes & réclamations","items":[
+  ["Faire une réclamation","to make a complaint","courant","J'ai fait une réclamation sur le site, sans réponse.",""],
+  ["Mon colis n'est jamais arrivé","my parcel never arrived","courant","Mon colis n'est jamais arrivé, pourtant il est marqué « livré ».",""],
+  ["Le numéro de suivi","the tracking number","courant","Vous pouvez me donner le numéro de suivi ?",""],
+  ["Le produit est défectueux","the product is faulty","courant","Le produit est défectueux, il ne s'allume pas.",""],
+  ["Être sous garantie","to be under warranty","courant","Votre téléphone est encore sous garantie.",""],
+  ["Le SAV","customer service / after-sales","courant","J'ai appelé le SAV trois fois cette semaine.","Service après-vente."],
+  ["Il y a eu un couac","there was a hitch","familier","Il y a eu un couac avec la réservation.",""],
+  ["J'ai été débité deux fois","I was charged twice","courant","J'ai été débité deux fois pour la même commande.","« Débitée » for a woman."],
+  ["Rester en attente","to be on hold","courant","Je suis resté en attente pendant quarante minutes.",""],
+  ["Se renvoyer la balle","to pass the buck","courant","Le livreur et le vendeur se renvoient la balle.",""],
+  ["Ça ne vient pas de chez nous","the problem isn't on our end","courant","Selon eux, ça ne vient pas de chez nous, c'est votre box.",""],
+  ["Un geste commercial","a goodwill gesture","courant","Pour s'excuser, ils m'ont fait un geste commercial de dix euros.",""],
+  ["Résilier un abonnement","to cancel a subscription","courant","Je souhaite résilier mon abonnement à la salle.",""],
+  ["Le délai de rétractation","the cooling-off period","courant","Pour un achat en ligne, le délai de rétractation est de quatorze jours.",""],
+  ["Saisir le médiateur","to refer the matter to the ombudsman","soutenu","Sans réponse sous deux mois, vous pouvez saisir le médiateur.",""],
+  ["Mettre en demeure","to serve formal notice","soutenu","Il a mis son propriétaire en demeure de rendre la caution.","« Une mise en demeure » = a letter before action."],
+  ["Exiger un remboursement","to demand a refund","courant","J'exige un remboursement intégral.",""],
+  ["Ma commande est bloquée","my order is stuck","courant","Ma commande est bloquée en préparation depuis une semaine.",""],
+  ["Ça ne tient pas debout","that doesn't hold water","courant","Leur explication ne tient pas debout.",""],
+  ["Je ne vais pas lâcher l'affaire","I'm not going to let this go","familier","Ils m'ont mal répondu, je ne vais pas lâcher l'affaire.",""],
+  ["Ça a cassé tout seul","it broke by itself","familier","Je vous assure, ça a cassé tout seul !",""]
  ]}
 ]}
