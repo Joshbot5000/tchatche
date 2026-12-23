@@ -1,5 +1,5 @@
 {
-"total":902,
+"total":944,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -998,5 +998,51 @@
   ["Ça ne tient pas debout","that doesn't hold water","courant","Leur explication ne tient pas debout.",""],
   ["Je ne vais pas lâcher l'affaire","I'm not going to let this go","familier","Ils m'ont mal répondu, je ne vais pas lâcher l'affaire.",""],
   ["Ça a cassé tout seul","it broke by itself","familier","Je vous assure, ça a cassé tout seul !",""]
+ ]},
+ {"d":"2026-12-23","t":"Cuisine","items":[
+  ["Mettre les petits plats dans les grands","to go all out (for a meal)","courant","Pour l'anniversaire de papa, maman a mis les petits plats dans les grands.",""],
+  ["Faire mijoter","to simmer","courant","Laisse mijoter la sauce une heure à feu doux.",""],
+  ["À feu doux","on a low heat","courant","Faites cuire à feu doux pendant dix minutes.","« À feu vif » = on a high heat."],
+  ["Égoutter les pâtes","to drain the pasta","courant","Tu peux égoutter les pâtes ? J'ai les mains prises.",""],
+  ["Éplucher les légumes","to peel the vegetables","courant","Je m'occupe d'éplucher les légumes.",""],
+  ["Émincer un oignon","to slice an onion thinly","courant","Commence par émincer un oignon.",""],
+  ["Une pincée de sel","a pinch of salt","courant","Ajoute une pincée de sel dans l'eau.",""],
+  ["Ça manque de sel","it needs more salt","courant","C'est bon, mais ça manque un peu de sel.",""],
+  ["Ça attache","it's sticking (to the pan)","courant","Remue, sinon ça attache au fond.",""],
+  ["J'ai fait cramer le gâteau","I burnt the cake","familier","J'ai fait cramer le gâteau, on va manger des biscuits.",""],
+  ["Fait maison","homemade","courant","La mayonnaise est faite maison.",""],
+  ["Une recette de grand-mère","an old family recipe","courant","C'est une recette de grand-mère, la meilleure tarte du monde.",""],
+  ["Les restes","the leftovers","courant","Ce soir, on finit les restes.",""],
+  ["Être un cordon-bleu","to be an excellent cook","courant","Son copain est un vrai cordon-bleu.",""],
+  ["Je ne sais même pas faire cuire un œuf","I can't even boil an egg","courant","Moi, cuisiner ? Je ne sais même pas faire cuire un œuf.",""],
+  ["Une cuillère à soupe","a tablespoon","courant","Mettez deux cuillères à soupe de sucre.","« Cuillère à café » = teaspoon."],
+  ["S'en lécher les doigts","to be finger-licking good","courant","Ses lasagnes, on s'en lèche les doigts.",""],
+  ["Un apéro dînatoire","drinks and nibbles instead of dinner","courant","Samedi, on fait un apéro dînatoire, ramène quelque chose à grignoter.",""],
+  ["Avoir les yeux plus gros que le ventre","one's eyes are bigger than one's stomach","courant","J'ai commandé trois plats, j'ai eu les yeux plus gros que le ventre.",""],
+  ["Faire bouillir de l'eau","to boil water","courant","Fais bouillir de l'eau pour le thé.",""],
+  ["Saler et poivrer","to season with salt and pepper","courant","Salez et poivrez selon votre goût.",""]
+ ]},
+ {"d":"2026-12-23","t":"Projets & avenir","items":[
+  ["Faire un stage à l'étranger","to do an internship abroad","courant","J'aimerais faire un stage à l'étranger l'année prochaine.",""],
+  ["Se reconvertir","to change careers","courant","Après dix ans dans la finance, elle s'est reconvertie dans le droit.",""],
+  ["Prendre une année sabbatique","to take a gap year / sabbatical","courant","Il prend une année sabbatique pour voyager.",""],
+  ["Avoir un plan B","to have a plan B","courant","Si je n'ai pas le concours, j'ai un plan B.",""],
+  ["Voir à long terme","to think long-term","courant","Il faut voir à long terme, pas seulement l'an prochain.",""],
+  ["Je me vois bien…","I can see myself…","courant","Je me vois bien vivre à Paris quelques années.",""],
+  ["Ce n'est pas pour tout de suite","it's not happening any time soon","courant","Acheter un appart ? Ce n'est pas pour tout de suite.",""],
+  ["Ça me trotte dans la tête","it's been on my mind","familier","L'idée de partir au Canada me trotte dans la tête.",""],
+  ["Sauter le pas","to take the plunge","courant","J'hésitais depuis longtemps, mais j'ai enfin sauté le pas.",""],
+  ["Tenter sa chance","to try one's luck","courant","Je vais tenter ma chance dans les grands cabinets.",""],
+  ["Monter sa boîte","to start one's own business","familier","Il a quitté son job pour monter sa boîte.",""],
+  ["Je me pose des questions","I'm having second thoughts","courant","Je me pose des questions sur mon orientation.",""],
+  ["Peser le pour et le contre","to weigh up the pros and cons","courant","Avant d'accepter l'offre, je pèse le pour et le contre.",""],
+  ["Se projeter","to picture one's future","courant","J'ai du mal à me projeter après le master.",""],
+  ["D'ici cinq ans","within five years","courant","D'ici cinq ans, j'aimerais être associé.",""],
+  ["Garder toutes les portes ouvertes","to keep all options open","courant","Je postule partout, je garde toutes les portes ouvertes.",""],
+  ["Être indécis","to be undecided","courant","Je suis encore indécis entre Londres et Paris.","« Indécise » for a woman."],
+  ["Avoir de l'ambition","to be ambitious","courant","Elle a de l'ambition, elle vise la Cour de cassation.",""],
+  ["Envisager de…","to be considering…","soutenu","J'envisage de m'installer à Lyon après mes études.",""],
+  ["À terme","eventually / in the long run","soutenu","À terme, je souhaiterais exercer en droit international.",""],
+  ["Faire carrière dans…","to build a career in…","courant","Il veut faire carrière dans l'arbitrage.",""]
  ]}
 ]}
