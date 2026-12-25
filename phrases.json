@@ -1,5 +1,5 @@
 {
-"total":944,
+"total":985,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -448,8 +448,7 @@
   ["Je reste sceptique","I'm still sceptical","courant","Les résultats ont l'air bons, mais je reste sceptique.",""],
   ["Je suis à fond pour","I'm all for it","familier","Un week-end à la mer ? Je suis à fond pour !",""],
   ["Je n'en pense pas moins","I have my own opinion (I'm just not saying)","familier","Je n'ai rien dit à ma tante, mais je n'en pense pas moins.","Silent disagreement."],
-  ["Selon moi","in my opinion","courant","Selon moi, la meilleure option est de partir tôt.",""],
-  ["C'est pas mon truc","it's not my thing","familier","Le camping, c'est pas mon truc.",""]
+  ["Selon moi","in my opinion","courant","Selon moi, la meilleure option est de partir tôt.",""]
  ]},
  {"d":"2026-11-25","t":"Faire des plans","items":[
   ["Ça te branche ?","do you fancy it?","familier","Un bowling samedi, ça te branche ?",""],
@@ -1044,5 +1043,51 @@
   ["Envisager de…","to be considering…","soutenu","J'envisage de m'installer à Lyon après mes études.",""],
   ["À terme","eventually / in the long run","soutenu","À terme, je souhaiterais exercer en droit international.",""],
   ["Faire carrière dans…","to build a career in…","courant","Il veut faire carrière dans l'arbitrage.",""]
+ ]},
+ {"d":"2026-12-25","t":"Goûts & préférences","items":[
+  ["J'en raffole","I'm crazy about it","courant","Le chocolat noir ? J'en raffole.",""],
+  ["Je suis accro au café","I'm addicted to coffee","familier","Je suis accro au café, j'en bois cinq par jour.",""],
+  ["Ça me laisse froid","it leaves me cold","courant","Le football, ça me laisse froid.",""],
+  ["Ce n'est pas ma tasse de thé","it's not my cup of tea","courant","L'opéra, ce n'est pas vraiment ma tasse de thé.",""],
+  ["Chacun ses goûts","each to their own","courant","Tu mets du ketchup sur tes pâtes ? Chacun ses goûts !",""],
+  ["Des goûts et des couleurs, on ne discute pas","there's no accounting for taste","courant","Tu aimes cette déco ? Bon, des goûts et des couleurs, on ne discute pas.",""],
+  ["Je suis plutôt du genre à…","I'm more the type to…","courant","Je suis plutôt du genre à rester chez moi le samedi soir.",""],
+  ["Ça me branche moyen","I'm not that keen","familier","Un film d'horreur ? Ça me branche moyen.",""],
+  ["Je ne crache pas dessus","I wouldn't say no to it","familier","Un bon champagne, je ne crache pas dessus.",""],
+  ["C'est mon péché mignon","it's my guilty pleasure","courant","Les macarons, c'est mon péché mignon.",""],
+  ["Je n'en suis pas fou","I'm not mad about it","courant","Le poisson, je n'en suis pas fou.","« Folle » for a woman."],
+  ["Ça me tente","I'm tempted / I fancy it","courant","Une glace ? Ça me tente bien.",""],
+  ["Ça me fait envie","that looks tempting","courant","Ton dessert me fait trop envie.",""],
+  ["Être difficile","to be a fussy eater","courant","Mon petit frère est très difficile, il ne mange que des pâtes.",""],
+  ["Être bon vivant","to enjoy the good things in life","courant","Mon oncle est un bon vivant, il adore les bons repas.",""],
+  ["Avoir des goûts de luxe","to have expensive tastes","courant","Elle a des goûts de luxe, elle ne boit que du champagne.",""],
+  ["C'est à tomber","it's to die for","familier","Leur tarte au citron est à tomber.",""],
+  ["Je suis team chat","I'm team cat","familier","Chiens ou chats ? Moi, je suis team chat.","Youth slang; « team » + anything."],
+  ["J'ai une préférence pour…","I have a preference for…","soutenu","J'ai une préférence pour les vins de Bourgogne.",""],
+  ["Cela m'indiffère","it's all the same to me","soutenu","Le lieu de la réunion m'indiffère, choisissez.",""],
+  ["Je kiffe","I love it","familier","Je kiffe trop cette chanson.","From Arabic; very common."]
+ ]},
+ {"d":"2026-12-25","t":"Premières rencontres","items":[
+  ["Comment tu t'appelles, déjà ?","what was your name again?","courant","Pardon, comment tu t'appelles, déjà ?",""],
+  ["On s'est déjà croisés, non ?","haven't we met before?","courant","On s'est déjà croisés, non ? À la soirée de Léa ?",""],
+  ["Tu fais quoi comme études ?","what are you studying?","courant","Alors, tu fais quoi comme études ? Droit, comme Léa ?",""],
+  ["Tu es en quelle année ?","what year are you in?","courant","Tu es en quelle année de droit ?",""],
+  ["Tu connais du monde ici ?","do you know many people here?","courant","Tu connais du monde ici, ou tu es venu seul ?",""],
+  ["Je ne connais personne","I don't know anyone","courant","Je ne connais personne à part la mariée.",""],
+  ["Je suis un ami de…","I'm a friend of…","courant","Je suis un ami de Thomas, on était au lycée ensemble.",""],
+  ["Tu habites dans le coin ?","do you live round here?","courant","Je t'ai déjà vu à la boulangerie, tu habites dans le coin ?",""],
+  ["On a des amis en commun","we've got friends in common","courant","Je crois qu'on a des amis en commun.",""],
+  ["Mettre un visage sur un nom","to put a face to a name","courant","Ça fait plaisir de mettre un visage sur un nom !",""],
+  ["Ton prénom, ça s'écrit comment ?","how do you spell your name?","courant","Ton prénom, ça s'écrit comment ? Avec un h ?",""],
+  ["Tu as Insta ?","are you on Insta?","familier","Tu as Insta ? Je t'ajoute.",""],
+  ["On échange nos numéros ?","shall we swap numbers?","courant","C'était sympa, on échange nos numéros ?",""],
+  ["Briser la glace","to break the ice","courant","Une petite blague pour briser la glace.",""],
+  ["Faire connaissance","to get acquainted","courant","Venez, on va faire connaissance autour d'un verre.",""],
+  ["On m'a beaucoup parlé de toi","I've heard a lot about you","courant","Enfin ! On m'a beaucoup parlé de toi.",""],
+  ["Vous êtes du côté de la mariée ?","are you on the bride's side?","courant","Vous êtes du côté de la mariée ou du marié ?",""],
+  ["Je suis nouveau ici","I'm new here","courant","Je suis nouveau ici, tu peux me montrer la cafét' ?","« Nouvelle » for a woman."],
+  ["Tu fais quoi de beau ce week-end ?","got anything nice planned this weekend?","courant","Enfin vendredi ! Tu fais quoi de beau ce week-end ?",""],
+  ["Tu es là depuis quand ?","how long have you been here?","courant","Tu es là depuis quand, à Paris ?",""],
+  ["C'est ton premier jour ?","is it your first day?","courant","C'est ton premier jour ? Bienvenue !",""]
  ]}
 ]}
