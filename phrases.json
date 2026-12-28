@@ -1,5 +1,5 @@
 {
-"total":985,
+"total":1027,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -1089,5 +1089,51 @@
   ["Tu fais quoi de beau ce week-end ?","got anything nice planned this weekend?","courant","Enfin vendredi ! Tu fais quoi de beau ce week-end ?",""],
   ["Tu es là depuis quand ?","how long have you been here?","courant","Tu es là depuis quand, à Paris ?",""],
   ["C'est ton premier jour ?","is it your first day?","courant","C'est ton premier jour ? Bienvenue !",""]
+ ]},
+ {"d":"2026-12-28","t":"Au téléphone","items":[
+  ["Qui est à l'appareil ?","who's speaking?","courant","Bonjour, qui est à l'appareil ?",""],
+  ["Vous avez fait un faux numéro","you've got the wrong number","courant","Désolé, il n'y a pas de Martine ici, vous avez fait un faux numéro.",""],
+  ["Je vous entends mal","I can't hear you very well","courant","Je vous entends mal, vous pouvez répéter ?",""],
+  ["Vous pouvez parler plus fort ?","could you speak up?","courant","Il y a du bruit, vous pouvez parler plus fort ?",""],
+  ["Je te mets sur haut-parleur","I'm putting you on speaker","courant","Attends, je te mets sur haut-parleur, je conduis.",""],
+  ["Un appel masqué","a withheld number","courant","Je ne réponds jamais aux appels masqués.",""],
+  ["Un appel en absence","a missed call","courant","J'ai trois appels en absence de ma mère.",""],
+  ["Ça sonne occupé","the line's engaged","courant","J'ai essayé de l'appeler, mais ça sonne occupé.",""],
+  ["Tapez 1","press 1","courant","Pour joindre le service client, tapez 1.",""],
+  ["Un conseiller va prendre votre appel","an adviser will be with you shortly","courant","Merci de patienter, un conseiller va prendre votre appel.",""],
+  ["Je vous appelle au sujet de…","I'm calling about…","courant","Bonjour, je vous appelle au sujet de l'annonce pour l'appartement.",""],
+  ["Je vous laisse mes coordonnées","I'll leave you my details","courant","Je vous laisse mes coordonnées, rappelez-moi quand vous voulez.",""],
+  ["Pouvez-vous m'épeler votre nom ?","could you spell your name?","courant","Pouvez-vous m'épeler votre nom de famille ?",""],
+  ["Il est en ligne","he's on another call","courant","Il est en ligne, vous voulez patienter ?",""],
+  ["On s'appelle en visio ?","shall we video call?","familier","On s'appelle en visio ce soir ?",""],
+  ["Un démarcheur","a cold caller","courant","Encore un démarcheur pour l'isolation des combles !",""],
+  ["Rappelez-moi sur mon portable","call me back on my mobile","courant","Je ne suis pas au bureau, rappelez-moi sur mon portable.",""],
+  ["Merci de votre appel","thank you for calling","courant","Merci de votre appel, bonne journée.",""],
+  ["Décrocher","to pick up (the phone)","courant","Ça fait dix fois que je l'appelle, il ne décroche pas.",""],
+  ["Je t'entends en écho","I'm getting an echo","courant","Je t'entends en écho, tu as mis le haut-parleur ?",""],
+  ["Je ne capte plus, je te rappelle","I'm losing signal, I'll call you back","familier","Je rentre dans le tunnel, je ne capte plus, je te rappelle.",""]
+ ]},
+ {"d":"2026-12-28","t":"Urgences","items":[
+  ["Faites le 112 !","call 112!","courant","Il ne respire plus, faites le 112 !","EU emergency number; in France also 15 (SAMU), 17 (police), 18 (fire)."],
+  ["Appelez le 17","call the police","courant","On a cassé ma vitre de voiture, appelez le 17.","17 = police in France."],
+  ["Il a fait un malaise","he's collapsed / had a funny turn","courant","Un homme a fait un malaise dans le métro.",""],
+  ["Il a perdu connaissance","he's lost consciousness","courant","Il est tombé et il a perdu connaissance.",""],
+  ["Il respire encore ?","is he still breathing?","courant","Il respire encore ? Vérifie son pouls.",""],
+  ["Faire un massage cardiaque","to do CPR","courant","Elle a fait un massage cardiaque en attendant les secours.",""],
+  ["Mettre quelqu'un en PLS","to put someone in the recovery position","courant","Mettez-le en PLS et ne le laissez pas seul.","Position latérale de sécurité."],
+  ["Un défibrillateur","a defibrillator","courant","Il y a un défibrillateur à l'entrée de la gare.",""],
+  ["Je me suis fait agresser","I've been attacked / mugged","courant","Je me suis fait agresser en rentrant hier soir.",""],
+  ["On m'a arraché mon sac","someone snatched my bag","courant","On m'a arraché mon sac devant la gare.",""],
+  ["Ça sent le gaz","I can smell gas","courant","Ça sent le gaz dans la cuisine, ouvre les fenêtres !",""],
+  ["Je me suis coupé","I've cut myself","courant","Je me suis coupé en épluchant les légumes.",""],
+  ["Je me suis brûlé","I've burnt myself","courant","Je me suis brûlé avec la poêle.",""],
+  ["C'est grave, docteur ?","is it serious, doctor?","courant","C'est grave, docteur ? Je dois aller aux urgences ?",""],
+  ["Ne bougez pas !","don't move!","courant","Ne bougez pas, les secours arrivent.",""],
+  ["Gardez votre calme","stay calm","courant","Gardez votre calme et suivez les instructions.",""],
+  ["Un témoin","a witness","courant","Il y a eu des témoins de l'accident ?",""],
+  ["Faire un constat amiable","to fill in an accident report","courant","On a eu un accrochage, on a fait un constat amiable.","Joint form drivers sign after a minor crash."],
+  ["Je me suis enfermé dehors","I've locked myself out","courant","Je me suis enfermé dehors, il faut appeler un serrurier.","Add -e for a woman."],
+  ["Une intoxication alimentaire","food poisoning","courant","J'ai eu une intoxication alimentaire après les fruits de mer.",""],
+  ["Appeler SOS Médecins","to call out a doctor","courant","Il est trop tard pour le généraliste, appelle SOS Médecins.","Home-visit doctors, available nights and weekends."]
  ]}
 ]}
