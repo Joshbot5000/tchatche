@@ -1,5 +1,5 @@
 {
-"total":1027,
+"total":1069,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -1135,5 +1135,51 @@
   ["Je me suis enfermé dehors","I've locked myself out","courant","Je me suis enfermé dehors, il faut appeler un serrurier.","Add -e for a woman."],
   ["Une intoxication alimentaire","food poisoning","courant","J'ai eu une intoxication alimentaire après les fruits de mer.",""],
   ["Appeler SOS Médecins","to call out a doctor","courant","Il est trop tard pour le généraliste, appelle SOS Médecins.","Home-visit doctors, available nights and weekends."]
+ ]},
+ {"d":"2026-12-30","t":"Questions utiles","items":[
+  ["Ça se prononce comment ?","how is it pronounced?","courant","« Oignon », ça se prononce comment ?",""],
+  ["C'est masculin ou féminin ?","is it masculine or feminine?","courant","« Après-midi », c'est masculin ou féminin ?","Both are accepted for « après-midi »."],
+  ["Tu peux me l'expliquer autrement ?","can you explain it another way?","courant","Je n'ai pas compris, tu peux me l'expliquer autrement ?",""],
+  ["C'est familier ou c'est poli ?","is that casual or polite?","courant","« Bouffer », c'est familier ou c'est poli ?",""],
+  ["Je ne suis pas sûr d'avoir compris","I'm not sure I understood","courant","Pardon, je ne suis pas sûr d'avoir compris la question.","Add -e for a woman."],
+  ["Tu veux dire que… ?","you mean that…?","courant","Tu veux dire qu'on doit tout recommencer ?",""],
+  ["Il reste de la place ?","is there any room left?","courant","Il reste de la place pour le cours de samedi ?",""],
+  ["C'est ouvert le dimanche ?","is it open on Sundays?","courant","Excusez-moi, c'est ouvert le dimanche ?",""],
+  ["Ça prend combien de temps ?","how long does it take?","courant","Pour aller à l'aéroport, ça prend combien de temps ?",""],
+  ["Il faut réserver ?","do you need to book?","courant","Pour le musée, il faut réserver ?",""],
+  ["Je peux vous poser une question ?","can I ask you a question?","courant","Excusez-moi, je peux vous poser une question ?",""],
+  ["Vous avez une minute ?","have you got a minute?","courant","Vous avez une minute ? J'aimerais vous parler du dossier.",""],
+  ["C'est par où ?","which way is it?","courant","La sortie, c'est par où ?",""],
+  ["Ça te va si… ?","is it OK with you if…?","courant","Ça te va si on se retrouve plutôt à 20 h ?",""],
+  ["Tu en as pour longtemps ?","will you be long?","courant","Tu en as pour longtemps dans la salle de bains ?",""],
+  ["Qu'est-ce qui se passe ?","what's going on?","courant","Il y a plein de police dehors, qu'est-ce qui se passe ?",""],
+  ["Ça sert à quoi ?","what's it for?","courant","Ce bouton, ça sert à quoi ?",""],
+  ["Il faut que j'apporte quelque chose ?","shall I bring anything?","courant","Pour samedi, il faut que j'apporte quelque chose ?",""],
+  ["Tu es sûr de toi ?","are you sure?","courant","Tu es sûr de toi ? Ça me paraît bizarre.",""],
+  ["Ça s'est passé comment ?","how did it go?","courant","Ton entretien, ça s'est passé comment ?",""],
+  ["Qu'est-ce que je vous dois ?","how much do I owe you?","courant","Merci beaucoup, qu'est-ce que je vous dois ?",""]
+ ]},
+ {"d":"2026-12-30","t":"Sport & salle","items":[
+  ["S'inscrire à la salle","to join the gym","courant","Je me suis inscrit à la salle en janvier, comme tout le monde.",""],
+  ["Un coach sportif","a personal trainer","courant","Mon coach sportif me fait faire des burpees.",""],
+  ["Faire du cardio","to do cardio","courant","Je fais vingt minutes de cardio avant la muscu.",""],
+  ["Soulever de la fonte","to pump iron","familier","Il passe ses soirées à soulever de la fonte.",""],
+  ["Faire du gainage","to do core work / planks","courant","Le gainage, c'est dur mais efficace.",""],
+  ["Une séance d'essai","a trial session","courant","La première séance d'essai est gratuite.",""],
+  ["Le vestiaire","the changing room","courant","J'ai oublié mon cadenas au vestiaire.",""],
+  ["Se mettre au sport","to take up exercise","courant","Je me suis enfin mis au sport cette année.",""],
+  ["Être sportif","to be sporty","courant","Je ne suis pas très sportif, mais j'aime marcher.","« Sportive » for a woman."],
+  ["Faire des longueurs","to swim lengths","courant","Je fais quarante longueurs à la piscine le matin.",""],
+  ["Nager le crawl","to swim front crawl","courant","Je sais nager le crawl, mais pas la brasse.","« La brasse » = breaststroke."],
+  ["Un cours de yoga","a yoga class","courant","J'ai un cours de yoga à midi.",""],
+  ["Battre son record","to beat one's personal best","courant","J'ai battu mon record au 10 km !",""],
+  ["Avoir des tablettes de chocolat","to have a six-pack","familier","Il a des tablettes de chocolat depuis qu'il fait du crossfit.",""],
+  ["Être motivé à bloc","to be totally fired up","familier","Je suis motivé à bloc pour le marathon.",""],
+  ["Faire de la grimpe","to go climbing","familier","On fait de la grimpe en salle le jeudi.","« L'escalade » is the standard word."],
+  ["Courir un 10 km","to run a 10K","courant","Je cours un 10 km dimanche matin.","Said « un dix kilomètres »."],
+  ["Taper dans un ballon","to kick a ball about","familier","On va taper dans un ballon au parc ?",""],
+  ["Faire un five","to play five-a-side","familier","Tous les mardis, on fait un five entre collègues.",""],
+  ["Faire du sport à jeun","to exercise on an empty stomach","courant","Je fais du sport à jeun le matin.",""],
+  ["Je suis mort","I'm dead (exhausted)","familier","Après cette séance de squats, je suis mort.",""]
  ]}
 ]}
