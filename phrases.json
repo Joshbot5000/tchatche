@@ -1,5 +1,5 @@
 {
-"total":1069,
+"total":1111,
 "batches":[
  {"d":"2026-10-27","t":"Expressions imagées","items":[
   ["Avoir un coup de foudre","to fall in love at first sight","courant","Ça a été le coup de foudre dès le premier soir.","Also for places: « un coup de foudre pour Lyon »."],
@@ -1181,5 +1181,51 @@
   ["Faire un five","to play five-a-side","familier","Tous les mardis, on fait un five entre collègues.",""],
   ["Faire du sport à jeun","to exercise on an empty stomach","courant","Je fais du sport à jeun le matin.",""],
   ["Je suis mort","I'm dead (exhausted)","familier","Après cette séance de squats, je suis mort.",""]
+ ]},
+ {"d":"2027-01-01","t":"Entretien d'embauche","items":[
+  ["Une lettre de motivation","a cover letter","courant","J'ai envoyé mon CV et une lettre de motivation au cabinet.",""],
+  ["Présentez-vous en quelques mots","tell me a bit about yourself","courant","Pour commencer, présentez-vous en quelques mots.","Classic opening question."],
+  ["Quels sont vos points forts ?","what are your strengths?","courant","Quels sont vos points forts, selon vous ?",""],
+  ["Mon principal défaut","my main weakness","courant","Mon principal défaut, c'est que j'ai du mal à déléguer.",""],
+  ["Pourquoi avoir choisi notre cabinet ?","why did you choose our firm?","courant","Pourquoi avoir choisi notre cabinet plutôt qu'un autre ?",""],
+  ["Où vous voyez-vous dans cinq ans ?","where do you see yourself in five years?","courant","Et où vous voyez-vous dans cinq ans ?",""],
+  ["Savoir travailler en équipe","to be a team player","courant","Dans ce métier, il faut savoir travailler en équipe.",""],
+  ["Être force de proposition","to be proactive / come up with ideas","soutenu","Nous cherchons quelqu'un qui soit force de proposition.","Common in French job ads."],
+  ["Savoir gérer la pression","to work well under pressure","courant","Je sais gérer la pression, surtout en période de clôture.",""],
+  ["Une expérience significative","relevant experience","soutenu","Vous avez une expérience significative en droit des affaires ?",""],
+  ["Mes prétentions salariales","my salary expectations","soutenu","Quelles sont vos prétentions salariales ?",""],
+  ["Le poste est à pourvoir dès…","the position starts from…","soutenu","Le poste est à pourvoir dès le 1er mars.",""],
+  ["Je suis disponible immédiatement","I can start straight away","courant","Je suis disponible immédiatement, mon stage se termine vendredi.",""],
+  ["Avez-vous des questions ?","do you have any questions?","courant","Avez-vous des questions sur le poste ?","Always have one ready."],
+  ["Un entretien en visio","a video interview","courant","Le premier tour, c'est un entretien en visio.",""],
+  ["Passer un entretien","to have an interview","courant","Je passe un entretien chez un cabinet d'affaires demain.",""],
+  ["Décrocher le poste","to land the job","familier","Elle a décroché le poste après trois entretiens !",""],
+  ["Votre candidature n'a pas été retenue","your application was unsuccessful","soutenu","Nous avons le regret de vous informer que votre candidature n'a pas été retenue.","Standard rejection wording."],
+  ["Le savoir-être","soft skills","soutenu","Au-delà des compétences, on regarde le savoir-être.",""],
+  ["Je suis très motivé par ce poste","I'm very keen on this role","courant","Je suis très motivé par ce poste, il correspond à mon projet.","« Motivée » for a woman."],
+  ["Une période d'essai de trois mois","a three-month probation period","courant","Le contrat prévoit une période d'essai de trois mois.",""]
+ ]},
+ {"d":"2027-01-01","t":"Sentiments & nuances","items":[
+  ["Avoir un pincement au cœur","to feel a pang","courant","J'ai eu un pincement au cœur en quittant mon appart.",""],
+  ["Être mal à l'aise","to feel uncomfortable","courant","Je suis mal à l'aise quand on parle d'argent.",""],
+  ["Avoir honte","to be ashamed / embarrassed","courant","J'ai eu honte de mon accent au début.",""],
+  ["Se sentir seul","to feel lonely","courant","Les premiers mois à Londres, je me sentais seul.","« Seule » for a woman."],
+  ["Avoir du mal à digérer","to struggle to get over something","familier","Cette note, j'ai encore du mal à la digérer.",""],
+  ["Être envieux","to be envious","courant","Il est un peu envieux de la réussite de son frère.",""],
+  ["Se sentir à sa place","to feel one belongs","courant","Dans cette équipe, je me sens enfin à ma place.",""],
+  ["Ne pas se sentir à la hauteur","to feel one isn't up to it","courant","Au début du stage, je ne me sentais pas à la hauteur.",""],
+  ["Le syndrome de l'imposteur","imposter syndrome","courant","J'ai souvent le syndrome de l'imposteur en amphi.",""],
+  ["Être rassuré","to feel reassured","courant","Je suis rassuré, le médecin dit que ce n'est rien.",""],
+  ["Avoir des remords","to feel remorse","courant","Il a des remords de lui avoir menti.",""],
+  ["Être blasé","to be jaded","courant","Après dix ans à Paris, il est un peu blasé.",""],
+  ["C'était mieux avant","things were better in the old days","familier","Pour mon grand-père, tout était mieux avant.","Often said ironically."],
+  ["Être rancunier","to bear grudges","courant","Elle n'est pas rancunière, elle pardonne vite.",""],
+  ["Être susceptible","to be touchy","courant","Fais attention à ce que tu dis, il est très susceptible.","Not « susceptible » in the English sense."],
+  ["Se faire du souci","to worry","courant","Ne te fais pas de souci, tout va bien se passer.",""],
+  ["Être tiraillé","to be torn","courant","Je suis tiraillé entre mon envie de rester et ce poste à Paris.",""],
+  ["Être aigri","to be bitter","courant","Depuis son licenciement, il est devenu aigri.",""],
+  ["Avoir la nostalgie de…","to feel nostalgic for…","courant","J'ai la nostalgie de mes années de lycée.",""],
+  ["Regretter amèrement","to bitterly regret","soutenu","Il regrette amèrement ses paroles.",""],
+  ["Éprouver de la tendresse pour…","to feel fondness for…","soutenu","J'éprouve beaucoup de tendresse pour cette ville.",""]
  ]}
 ]}
